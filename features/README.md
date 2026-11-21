@@ -158,6 +158,7 @@ branches, forming the basis of PR #7 (merge of both branches into `main`).
 | 56 | Targeted Intent Training & MCP Data Promotion | [56-targeted-intent-training-and-mcp-data-promotion.md](56-targeted-intent-training-and-mcp-data-promotion.md) | Category-specific interactive voice collection (`nexus collect -c -i`), full 55-intent coverage, zero-quarantine promotion, and aligned intent mastery |
 | 57 | Apex Wake Word Evolution & Hardware Adaptation | [57-apex-wake-word-evolution-and-hardware-adaptation.md](57-apex-wake-word-evolution-and-hardware-adaptation.md) | Spectral microphone prober, chassis resonance auto-tuning (128.3 Hz HPF), dynamic AGC pre-gain, phantom trigger elimination, and multilingual negative augmentation |
 | 58 | NEXUS on Linux: Windows codebase + Linux layer | [58-linux-port-windows-base-and-linux-layer.md](58-linux-port-windows-base-and-linux-layer.md) | Layer-shell overlay below the panels, system-drawer sidebar, X11 fallback, PipeWire microphone root cause, the aura, wake-word performance |
+| 59 | Understanding a misheard command (plan 06, steps 1-4) | [59-misheard-command-correction-plan-and-implementation.md](59-misheard-command-correction-plan-and-implementation.md) | The plan and how it was built: sound matcher for app names, speech hint from the user's own apps, confidence rejected, numbered "which one?" question; tests and the live run |
 
 
 

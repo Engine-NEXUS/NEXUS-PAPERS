@@ -118,3 +118,7 @@ Cross-cutting architectural evaluations and debugging studies:
 - **[Diagnostic Review & Performance Audit](system-architecture/diagnostic-review-2026-09-12.md)**
 - **[Orb Stuck Animation Root Cause Analysis](system-architecture/orb-stuck-animation-root-cause-2026-09-18.md)**
 - **[PR Analyse Button & Sidecar Event Flow](system-architecture/pr-analyse-button-flow-2026-09-18.md)**
+
+### 🎙️ 7. Voice Accuracy (`voice-accuracy/`)
+How NEXUS recovers words the recogniser heard wrong:
+- **[Misheard words: research sources, research plan and research implementation (2026-11-22)](voice-accuracy/misheard-words-research-sources-plan-and-implementation-2026-11-22.md)** — sources (Voice Access, Dragon, Talon, Home Assistant, Wispr, Apple and Google research), five hypotheses, the prototype, the Rust matcher, the speech-prompt A/B, the confidence check, the real-app-list probe and the live run, with limits
