@@ -16,6 +16,7 @@ docs/research/
 ├── system-architecture/     # Core system patterns, diagnostic reviews, and UI animations
 ├── screen-agent-stack/      # Screen agent vision models, TTS/STT/OCR/memory latency audit
 ├── 2026-10-competitive-audit/  # 10-angle audit vs. the live state of the art (Oct 2026)
+├── macos-platform/           # macOS native windowing, Siri UI reverse engineering, and overlay architecture (see 00-index.md)
 └── linux-platform/           # Linux computer control, browser engines, Pop!_OS rounds (see 00-index.md)
 ```
 
@@ -122,3 +123,9 @@ Cross-cutting architectural evaluations and debugging studies:
 ### 🎙️ 7. Voice Accuracy (`voice-accuracy/`)
 How NEXUS recovers words the recogniser heard wrong:
 - **[Misheard words: research sources, research plan and research implementation (2026-11-22)](voice-accuracy/misheard-words-research-sources-plan-and-implementation-2026-11-22.md)** — sources (Voice Access, Dragon, Talon, Home Assistant, Wispr, Apple and Google research), five hypotheses, the prototype, the Rust matcher, the speech-prompt A/B, the confidence check, the real-app-list probe and the live run, with limits
+
+### 🍎 8. macOS Platform & Siri UI (`macos-platform/`)
+Native AppKit/SkyLight floating overlay and macOS Siri reverse engineering:
+- **[00. Index](macos-platform/00-index.md)**
+- **[01. Reverse Engineering macOS Siri UI & Floating Overlay Architecture](macos-platform/01-siri-ui-reverse-engineering-and-overlay-architecture.md)**:
+  Complete REA + Mach-O/AppKit/SkyLight teardown of `Siri.app` (`SiriUXPresentationWindow`), `Siri AI.app` (`CampoUIInternal`, `SpotlightUIInternal.FluidWindow`), UI element hierarchy, spring/glass constants, and the NEXUS `macos/src-tauri/` implementation blueprint.

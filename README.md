@@ -77,6 +77,7 @@ If you are exploring the codebase or contributing a new feature, follow this rea
 - **[live-mode/](research/live-mode/live-mode-feasibility-2026-09-11.md)** — Low-latency continuous voice streaming and live dictation.
 - **[mcp-connection/](research/mcp-connection/README.md)** — 9-part research series on MCP bridges, OAuth 2.1, and QR session rotation.
 - **[system-architecture/](research/system-architecture/05-enterprise-patterns-research.md)** — Enterprise patterns, UI animation root causes, and diagnostics.
+- **[macos-platform/](research/macos-platform/00-index.md)** — macOS Siri UI reverse engineering, AppKit/SkyLight always-on-top floating panel mechanics, and NEXUS macOS overlay blueprint.
 - **[linux-platform/](research/linux-platform/00-index.md)** — Linux computer control (AT-SPI, CDP, browser engines), coverage and guardrails, and the Pop!_OS rounds 1–7.
 
 ### 4. 🌐 [9Router Research](9router-research/README.md)
