@@ -73,9 +73,13 @@ Deep-dive investigations into laptop internal mic arrays, spectral noise gates, 
   Analysis of laptop mic arrays (Intel Smart Sound Technology, Realtek HD Audio), fan resonance peaks (113.3 Hz), automatic high-pass filtering (128.3 Hz), dynamic hardware pre-gain scaling, and impulsive noise rejection (coughs, key clicks).
 
 ### ⚡ 2. Wake Word Research (`wakeword/`)
-Production plans and benchmarks for real-time edge wake word detection:
+Production plans, reverse-engineering analyses, and benchmarks for real-time edge wake word detection and speaker enrollment:
 - **[Wake Word Training Production Plan](wakeword/wake-word-training-production-plan-2026-09-14.md)**:
   Architecture and deployment specs for openWakeWord embedding classifiers, false alarm suppression, and Google Colab / local PyTorch training workflows.
+- **[Hey Siri Reverse Engineering (`corespeechd`)](wakeword/hey-siri-reverse-engineering-rea-2026-11-06.md)**:
+  REA teardown of macOS `corespeechd`, 146 entitlements, two-pass Hearst/Remora detection, `.hmm` assets, `hybridendpointer.json`, and NEXUS wake gaps.
+- **[Siri Voice Enrollment, Speaker Profile Training & Continuous Adaptation RE](wakeword/siri-voice-enrollment-and-speaker-training-re-2026-11-26.md)**:
+  Complete RE of macOS Siri's 5-sentence voice training flow (`SiriUI`, `SpeakerRecognition`, `CoreSpeech`, `regex.json`, `SSREnrollmentSNRCalculator`, `SAT` + `PSR`, encrypted clip retention, and `40`-utterance implicit adaptation) plus NEXUS `/macos` audit & implementation blueprint.
 
 ### 🧠 3. NLU & Intent Engine (`nlu-intent/`)
 Taxonomy, benchmark datasets, STT conditioning, and model evaluation:
