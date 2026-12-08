@@ -17,6 +17,7 @@ docs/research/
 ├── screen-agent-stack/      # Screen agent vision models, TTS/STT/OCR/memory latency audit
 ├── 2026-10-competitive-audit/  # 10-angle audit vs. the live state of the art (Oct 2026)
 ├── macos-platform/           # macOS native windowing, Siri UI reverse engineering, and overlay architecture (see 00-index.md)
+├── instagram-control-channel/  # Instagram DMs as a private control channel (2026-12 feasibility paper)
 └── linux-platform/           # Linux computer control, browser engines, Pop!_OS rounds (see 00-index.md)
 ```
 
