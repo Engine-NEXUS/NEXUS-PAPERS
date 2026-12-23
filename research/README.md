@@ -22,6 +22,7 @@ docs/research/
 ├── phone-call-handling/      # Announce, answer and screen Phone Link calls (2026-12 feasibility paper)
 ├── meeting-notes/            # Bot-free meeting transcription and summaries (2026-12 design paper)
 ├── activity-aware-suggestions/ # Proactive suggestions from activity metadata, no screen recording (2026-12 design paper)
+├── understanding-and-actions-2026-12/ # Speech, command meaning, shutdown, coding agents, notifications, with sources (2026-12)
 └── linux-platform/           # Linux computer control, browser engines, Pop!_OS rounds (see 00-index.md)
 ```
 
