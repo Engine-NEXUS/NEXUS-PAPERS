@@ -16,6 +16,7 @@ docs/research/
 ├── system-architecture/     # Core system patterns, diagnostic reviews, and UI animations
 ├── screen-agent-stack/      # Screen agent vision models, TTS/STT/OCR/memory latency audit
 ├── 2026-10-competitive-audit/  # 10-angle audit vs. the live state of the art (Oct 2026)
+├── nexus-december-2026/        # Sixteen changes of 26 to 28 Dec 2026: question, data, result, limits; and eleven rivals out of 5
 ├── macos-platform/           # macOS native windowing, Siri UI reverse engineering, and overlay architecture (see 00-index.md)
 ├── instagram-control-channel/  # Instagram DMs as a private control channel (2026-12 feasibility paper)
 ├── document-studio/          # Grounded invoices, Excel, Word, PDF, Power BI from screen/chat/email (2026-12 design paper)
@@ -24,6 +25,16 @@ docs/research/
 ├── activity-aware-suggestions/ # Proactive suggestions from activity metadata, no screen recording (2026-12 design paper)
 └── linux-platform/           # Linux computer control, browser engines, Pop!_OS rounds (see 00-index.md)
 ```
+
+---
+
+## NEXUS in December 2026
+
+**Start here:** [`nexus-december-2026/README.md`](nexus-december-2026/README.md)
+
+Fourteen papers on changes 285 to 299 and 303: understanding, hearing, wake word, undo, safety, project names, pointing and the
+choice of an AI service. [All test evidence](nexus-december-2026/13-all-test-evidence.md) and the
+[comparison with eleven rivals](nexus-december-2026/14-nexus-and-its-rivals.md) are separate files.
 
 ---
 

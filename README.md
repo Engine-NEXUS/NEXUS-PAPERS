@@ -71,6 +71,7 @@ If you are exploring the codebase or contributing a new feature, follow this rea
 
 ### 3. 🔬 [Research](research/README.md)
 *Comprehensive research knowledge base organized into 7 thematic subdirectories.*
+- **[nexus-december-2026/](research/nexus-december-2026/README.md)** — Sixteen changes of December 2026 with data, results and limits, all test evidence, and NEXUS against eleven rivals out of 5.
 - **[micspecification/](research/micspecification/apex-wake-word-and-laptop-mic-hardware-adaptation.md)** — Laptop microphone hardware prober, chassis resonance peaks, dynamic AGC, and impulsive noise filters.
 - **[wakeword/](research/wakeword/wake-word-training-production-plan-2026-09-14.md)** — openWakeWord acoustic training, negative augmentation, and loss weighting.
 - **[nlu-intent/](research/nlu-intent/command-phrasing-catalog-2026-09-11.md)** — 55-intent phrasing catalogs, dataset audits, and STT vocabulary bias.
